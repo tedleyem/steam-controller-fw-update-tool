@@ -1,0 +1,1 @@
+ValveFirmwareUpdateApp.exe updatescripts\fw_images\production\vcf_wired_controller_d0g.bin

@@ -1,0 +1,1 @@
+ValveFirmwareUpdateApp.exe updatescripts\fw_images\ble\vcf_wired_controller_d0g.bin
